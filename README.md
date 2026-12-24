@@ -1,40 +1,58 @@
-name: Update profile stats
+<!-- ───────────── HERO ───────────── -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="NDYYVERSE: Creative Developer. Building Digital Experiences.">
+</picture>
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+<br>
 
-permissions:
-  contents: write
+<!-- ───────────── ABOUT ───────────── -->
+<p><img src="./assets/h-about.svg" width="480" alt="About Me"></p>
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
+- Interested in **Game Development**.
+- Exploring **Web Development**.
+- Building interactive digital experiences.
+- Always learning and experimenting.
 
-      - name: Stats card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=NdyyVerse&show_icons=true&hide_rank=true&card_width=450&title_color=A78BFA&icon_color=67E8F9&text_color=F1F5F9&bg_color=0D1117&border_color=30363D
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
+<br>
 
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=NdyyVerse&layout=compact&langs_count=6&card_width=300&title_color=A78BFA&text_color=F1F5F9&bg_color=0D1117&border_color=30363D
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
+<!-- ───────────── TECH STACK ───────────── -->
+<p><img src="./assets/h-stack.svg" width="480" alt="Tech Stack"></p>
 
-      - name: Commit cards
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --cached --quiet || (git commit -m "chore: update stats cards" && git push)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" width="330" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code">
+</p>
+
+<br>
+
+<!-- ───────────── PROJECTS ─────────────
+     Ganti nama, deskripsi, fokus, dan tautan repository. -->
+<p><img src="./assets/h-projects.svg" width="480" alt="Featured Projects"></p>
+
+### `01` Project Name
+> Short description: what it is and what makes it interesting.
+>
+> `Game Development` &nbsp;·&nbsp; [**View repository →**](https://github.com/NdyyVerse?tab=repositories)
+
+### `02` Project Name
+> Short description: what it is and what makes it interesting.
+>
+> `Web Development` &nbsp;·&nbsp; [**View repository →**](https://github.com/NdyyVerse?tab=repositories)
+
+<br>
+
+<!-- ───────────── STATISTICS ─────────────
+     Dibuat otomatis oleh .github/workflows/stats.yml -->
+<p><img src="./assets/h-stats.svg" width="480" alt="GitHub Statistics"></p>
+
+<p align="center">
+  <img src="./profile/stats.svg" width="450" alt="GitHub statistics of NdyyVerse">
+  <img src="./profile/top-langs.svg" width="300" alt="Top languages of NdyyVerse">
+</p>
+
+<br>
+
+<!-- ───────────── FOOTER ───────────── -->
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="CREATE BEYOND LIMITS.">
+</p>
