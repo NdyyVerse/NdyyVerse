@@ -25,24 +25,17 @@
 
 <br>
 
-<!-- ───────────── PROJECTS ─────────────
-     Ganti nama, deskripsi, fokus, dan tautan repository. -->
+<!-- ───────────── PROJECTS ───────────── -->
 <p><img src="./assets/h-projects.svg" width="480" alt="Featured Projects"></p>
 
-### `01` Project Name
-> Short description: what it is and what makes it interesting.
+> **Something is being built.**
+> The first projects of the NDYYVERSE are on the way: games and web experiments.
 >
-> `Game Development` &nbsp;·&nbsp; [**View repository →**](https://github.com/NdyyVerse?tab=repositories)
-
-### `02` Project Name
-> Short description: what it is and what makes it interesting.
->
-> `Web Development` &nbsp;·&nbsp; [**View repository →**](https://github.com/NdyyVerse?tab=repositories)
+> `In progress`
 
 <br>
 
-<!-- ───────────── STATISTICS ─────────────
-     Dibuat otomatis oleh .github/workflows/stats.yml -->
+<!-- ───────────── STATISTICS ───────────── -->
 <p><img src="./assets/h-stats.svg" width="480" alt="GitHub Statistics"></p>
 
 <p align="center">
